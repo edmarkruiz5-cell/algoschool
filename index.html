@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AlgoSchool – DSA Algorithm Visualizer</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><a class="logo" href="#">Algo<b>School</b></a><small>Data Structures &amp; Algorithms</small><a class="hl" href="#members">👥 Members</a><span id="th"></span></header>
+<div class="bar">Learn how it works. Watch every step.</div>
+<section id="land"><div id="lb"></div><canvas id="fx"></canvas><div class="lc"><h1>Algo<b>School</b></h1><a class="btn" id="start" href="#members">▶ Start</a></div></section>
+<section id="mem"><a class="homeb" href="#">← Home</a><h1>Meet the Team</h1><p>DIT 2 · Tap a card to reveal a member</p>
+<button id="all">✨ Reveal all</button><button id="rst" class="alt">↺ Reset</button><div id="cnt">0 / 5 revealed</div>
+<a class="go" href="#bubble">Proceed to Algorithms →</a>
+<div class="grid" id="g"></div>
+<a class="go" href="#bubble">Proceed to Algorithms →</a></section>
+<div class="wrap">
+<nav id="nav"></nav>
+<main>
+<h1 id="ttl"></h1>
+<p id="desc"></p>
+<div class="tabs"><button data-k="a">Animation</button><button data-k="e">Explanation</button><button data-k="d">Code</button><button data-k="c">Complexity</button><span class="pn"><button id="pv" class="alt">‹ Prev</button><button id="nx" class="alt">Next ›</button></span></div>
+<div class="try" data-t="a">
+<h3>Try it Yourself</h3>
+<div class="ctl">
+<button id="go">Start</button><button id="st" class="alt">Step</button><button id="rs" class="alt">Reset</button><button id="rn" class="alt">Randomize</button>
+<label>Size <input type="range" id="size" min="5" max="40" value="16"></label>
+<label>Speed <input type="range" id="spd" min="1" max="10" value="5"></label>
+</div>
+<div class="ctl" style="border-top:1px solid var(--bd)">
+<label>Edit numbers (0–99, separated by commas) <input type="text" id="cust"></label><button id="use">Apply</button>
+<label id="tgw" class="hide">Target <input type="number" id="tg" min="0" max="99"></label>
+</div>
+<div id="box" aria-label="Array visualization"></div>
+<div class="key"><span><i style="background:var(--cmp)"></i>Comparing / reading</span><span><i style="background:var(--swp)"></i>Swap / write</span><span><i style="background:var(--piv)"></i>Pivot</span><span><i style="background:var(--dn)"></i>Sorted</span><span><i style="background:var(--fd)"></i>Found</span></div>
+<div id="stats"></div>
+<div id="msg" aria-live="polite"></div>
+</div>
+<div data-t="c"><h3>Complexity</h3>
+<table><tr><th>Best</th><th>Average</th><th>Worst</th><th>Space</th><th id="sth">Stable</th></tr><tr id="cx"></tr></table></div>
+<div data-t="e"><h3>How it works</h3>
+<ol id="how"></ol></div>
+<div data-t="d"><h3>Code (Python) with line-by-line explanation</h3>
+<div class="cw"><table id="codet"><thead><tr><th>Line</th><th>Code</th><th>What it does</th></tr></thead><tbody id="code"></tbody></table></div></div>
+<div class="pn2"><button id="pv2" class="alt"></button><button id="nx2"></button></div>
+</main>
+</div>
+<script src="js/script.js"></script>
+</body>
+</html>
